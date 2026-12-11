@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "asOfDate": "2024-01-05",
+  "source": "虚构示例",
+  "yearProfit": 200.0,
+  "yearReturnPct": 2.0,
+  "items": [
+    {"symbol": "sh699998", "yearProfit": 200.0, "yearReturnPct": 2.0}
+  ]
+}

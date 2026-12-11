@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "anchorDate": "2024-01-05",
+  "previousDate": "2024-01-04",
+  "previousYearProfit": 100.0,
+  "previousYearReturnPct": 1.0,
+  "anchorPriceSource": "虚构示例",
+  "anchorPriceObservedAt": "2024-01-05T15:00:00+08:00",
+  "positions": [
+    {"symbol": "sh699998", "quantity": 100.0, "anchorClosePrice": 11.0,
+     "anchorDayChange": 1.0, "previousYearProfit": 100.0, "previousYearReturnPct": 1.0}
+  ]
+}

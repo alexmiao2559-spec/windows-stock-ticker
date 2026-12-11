@@ -1,0 +1,17 @@
+{
+  "symbols": ["sh699998", "sz399998"],
+  "holdingSymbols": ["sh699998"],
+  "refreshSeconds": 15,
+  "pixelsPerSecond": 48,
+  "height": 64,
+  "fontSize": 12,
+  "fontFamily": "Microsoft YaHei UI",
+  "background": "#101820",
+  "upColor": "#FF6278",
+  "downColor": "#58D49B",
+  "neutralColor": "#CBD8E5",
+  "staleColor": "#F4B768",
+  "accentPrimary": "#7EE4E1",
+  "opacity": 1.0,
+  "gap": 24
+}

@@ -1,0 +1,6 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {"id": "demo-buy-1", "date": "2024-01-08", "kind": "buy", "symbol": "sh699998", "quantity": 20.0, "price": 11.10, "fee": 2.0}
+  ]
+}
